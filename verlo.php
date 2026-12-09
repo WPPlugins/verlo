@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       Verlo
+ * Plugin Name:       Verlo - AI SEO Article Publisher
  * Plugin URI:        https://verlohub.com/
  * Description:       Publishes the articles you write and approve in Verlo to this site. Planning, writing and editing all happen at app.verlohub.com; this plugin only receives finished articles and creates or updates the post, with the layout, SEO fields and FAQ data in place.
- * Version:           2.1.6
+ * Version:           2.1.7
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Verlo
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VERLO_VERSION', '2.1.6' );
+define( 'VERLO_VERSION', '2.1.7' );
 define( 'VERLO_FILE', __FILE__ );
 define( 'VERLO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'VERLO_URL', plugin_dir_url( __FILE__ ) );

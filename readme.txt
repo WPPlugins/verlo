@@ -1,14 +1,14 @@
-=== Verlo ===
+=== Verlo - AI SEO Article Publisher ===
 Contributors: verlo
 Tags: seo, content, publishing, articles, faq schema
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.1.6
+Stable tag: 2.1.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Publishes the articles you write and approve in Verlo to your site, with the layout, SEO fields and FAQ data in place.
+SEO articles planned by AI and approved by you, published as native blocks with SEO fields and FAQ schema.
 
 == Description ==
 
@@ -65,6 +65,9 @@ See "External services" above for the full list. Your posts, pages, users and co
 Verlo's settings are removed. Posts that were published stay exactly as they are.
 
 == Changelog ==
+
+= 2.1.7 =
+* The plugin is now listed as "Verlo - AI SEO Article Publisher". No other changes.
 
 = 2.1.6 =
 * The author is now shown as Verlo. No other changes.
