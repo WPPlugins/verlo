@@ -4,7 +4,7 @@ Tags: seo, content, publishing, articles, faq schema
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.1.5
+Stable tag: 2.1.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -65,6 +65,9 @@ See "External services" above for the full list. Your posts, pages, users and co
 Verlo's settings are removed. Posts that were published stay exactly as they are.
 
 == Changelog ==
+
+= 2.1.6 =
+* The author is now shown as Verlo. No other changes.
 
 = 2.1.5 =
 * Fixed the layout of the notes on the settings page. Clearer disclosure of what the plugin sends to Verlo.
